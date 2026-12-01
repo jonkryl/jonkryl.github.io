@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Как Мотомаршрут использует геопозицию, карты и файлы GPX.">
+  <title>Мотомаршрут · Политика конфиденциальности / Privacy policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+      --paper: #fbf8f3;
+      --ink: #23201e;
+      --muted: #58524c;
+      --link: #9b3712;
+      --line: #ded7cf;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #141619;
+        --ink: #f3efe8;
+        --muted: #b1b8bf;
+        --link: #ff9a66;
+        --line: #3a4046;
+      }
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    main {
+      max-width: 46rem;
+      margin: 0 auto;
+      padding: 2rem clamp(1rem, 5vw, 2.5rem) 4rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    a {
+      color: var(--link);
+      text-underline-offset: .15em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    article + article {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--line);
+    }
+
+    h1, h2, h3 {
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin: 0 0 .75rem;
+      font-size: clamp(2rem, 7vw, 3rem);
+    }
+
+    h2 {
+      margin: 0 0 .75rem;
+      font-size: clamp(1.7rem, 6vw, 2.4rem);
+    }
+
+    h3 {
+      margin: 1.8rem 0 .4rem;
+      font-size: 1.15rem;
+    }
+
+    p {
+      margin: .45rem 0 .95rem;
+    }
+
+    .date {
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Язык / Language">
+      <a href="#ru" lang="ru">Русский</a>
+      <a href="#en" lang="en">English</a>
+    </nav>
+    <h1>Мотомаршрут · <span lang="en">Moto Route</span></h1>
+
+    <article id="ru" aria-labelledby="ru-title">
+      <h2 id="ru-title">Политика конфиденциальности</h2>
+      <p class="date">Мотомаршрут для Android · <time datetime="2026-12-01">1 декабря 2026 г.</time></p>
+      <p>Издатель приложения — SamokrylTeam. Мотомаршрут работает без регистрации. В приложении нет рекламы и отдельных сервисов аналитики.</p>
+
+      <h3>Геопозиция и маршруты</h3>
+      <p>Если вы предоставите разрешение Android, приложение использует доступную точную или примерную геопозицию, пока вы им пользуетесь. Она нужна, чтобы показать ваше местоположение, центрировать карту, начать маршрут от текущей точки и подобрать офлайн-регион. Начало маршрута можно указать на карте. Разрешение на геопозицию можно изменить в настройках Android.</p>
+      <p>Координаты из Android, выбранные точки и расчёт маршрута обрабатываются на устройстве. Сервер расчёта маршрутов издателя не используется. Фоновая задача получает идентификатор региона и продолжает загрузку или подготовку карты без запроса геопозиции. Если вы разрешите уведомления Android, они покажут ход загрузки.</p>
+
+      <h3>Запросы карт через интернет</h3>
+      <p>Онлайн-карта загружает стили и тайлы из OpenFreeMap. Запросы передают служебные сетевые данные, включая IP-адрес, адрес ресурса и сведения о приложении и Android в User-Agent. Адреса тайлов показывают, какую область карты вы просматриваете, в том числе после центрирования по геопозиции. OpenFreeMap может сохранять IP и адрес запроса в журналах ошибок и временно вести журнал IP при инцидентах безопасности. Сервис может использовать Cloudflare. <a href="https://openfreemap.org/privacy/">Политика OpenFreeMap</a>.</p>
+      <p>Для офлайн-карт приложение напрямую скачивает выгрузку OpenStreetMap у Geofabrik и проверяет обновления установленных регионов. Адрес запроса содержит название региона. В журналах Geofabrik частичный IP, URL, время и User-Agent хранятся до 90 дней. Подготовка карты и дорожного графа выполняется на устройстве. <a href="https://www.geofabrik.de/geofabrik/imprint.html">Политика Geofabrik</a>.</p>
+      <p>Запросы карт передаются по HTTPS. Правила обработки и сроки хранения сетевых журналов определяют поставщики карт.</p>
+
+      <h3>Хранение, удаление и экспорт</h3>
+      <p>Скачанные карты хранятся на устройстве. Их можно удалить в настройках Мотомаршрута. Настройки приложения, кэш и временные файлы находятся в хранилище приложения. Его можно очистить в настройках Android или удалить вместе с приложением.</p>
+      <p>При экспорте файл GPX с координатами маршрута записывается туда, куда вы укажете в системном окне Android. Если вы выберете облачное хранилище, файл получит выбранный сервис по его правилам. Сохранённый GPX можно удалить в выбранной папке или сервисе.</p>
+
+      <h3>Связь с издателем</h3>
+      <p>Если вы напишете нам, мы используем ваш адрес и содержание письма, чтобы ответить. Переписка хранится столько, сколько нужно для обработки обращения и выполнения применимых требований. По вопросам конфиденциальности и удаления переписки обращайтесь в SamokrylTeam. <a href="mailto:jonkryl@gmail.com">jonkryl@gmail.com</a>.</p>
+    </article>
+
+    <article id="en" lang="en" aria-labelledby="en-title">
+      <h2 id="en-title">Privacy policy</h2>
+      <p class="date">Moto Route for Android · <time datetime="2026-12-01">December 1, 2026</time></p>
+      <p>SamokrylTeam publishes Moto Route. The app works without an account and uses no ads or separate analytics services.</p>
+
+      <h3>Location and routes</h3>
+      <p>If you grant Android permission, the app uses the precise or approximate location available while you use it. It uses location to show where you are, center the map, start a route from your current position, and select an offline region. You can also choose a route start on the map. You can change location permission in Android settings.</p>
+      <p>Android location coordinates, selected waypoints, and route calculations are processed on your device. The publisher operates no routing server for the app. A background task receives the region identifier and can continue downloading or preparing the map without requesting your location. If you allow Android notifications, they show download progress.</p>
+
+      <h3>Online map requests</h3>
+      <p>The online map loads styles and tiles from OpenFreeMap. Requests carry network details such as your IP address, the requested resource URL, and app and Android information in the User-Agent. Tile URLs indicate the map area you are viewing, including when you center the map on your location. OpenFreeMap may keep IP addresses and requested URLs in error logs and temporarily log IP addresses during security incidents. It may use Cloudflare. <a href="https://openfreemap.org/privacy/">OpenFreeMap privacy policy</a>.</p>
+      <p>For offline maps, the app downloads an OpenStreetMap extract directly from Geofabrik and checks installed regions for updates. The request URL identifies the region. Geofabrik retains logs containing a partial IP address, URL, timestamp, and User-Agent for up to 90 days. The app prepares the map and road graph on your device. <a href="https://www.geofabrik.de/geofabrik/imprint.html">Geofabrik privacy statement</a>.</p>
+      <p>Map requests use HTTPS. The map providers set their own rules and retention periods for network logs.</p>
+
+      <h3>Storage, deletion, and export</h3>
+      <p>Downloaded maps are stored on your device. You can delete them in Moto Route settings. App settings, cache, and temporary files are kept in app storage. You can clear it in Android settings or remove it by uninstalling the app.</p>
+      <p>When you export a GPX file, the app writes the route coordinates to the location you select in Android's document picker. If you choose cloud storage, that provider receives the file under its own terms. You can delete the exported GPX in the folder or service where you saved it.</p>
+
+      <h3>Contact</h3>
+      <p>If you email us, we use your address and message to reply. We keep correspondence as long as needed to handle your inquiry and meet applicable requirements. For privacy questions or requests to delete correspondence, contact SamokrylTeam. <a href="mailto:jonkryl@gmail.com">jonkryl@gmail.com</a>.</p>
+    </article>
+  </main>
+</body>
+</html>
