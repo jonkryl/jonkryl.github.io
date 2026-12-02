@@ -101,17 +101,25 @@
 
     <article id="ru" aria-labelledby="ru-title">
       <h2 id="ru-title">Политика конфиденциальности</h2>
-      <p class="date">Мотомаршрут для Android · <time datetime="2026-12-01">1 декабря 2026 г.</time></p>
-      <p>Издатель приложения — SamokrylTeam. Мотомаршрут работает без регистрации. В приложении нет рекламы и отдельных сервисов аналитики.</p>
+      <p class="date">Мотомаршрут для Android · <time datetime="2026-12-02">2 декабря 2026 г.</time></p>
+      <p>Издатель приложения — SamokrylTeam. Мотомаршрут работает без регистрации. В приложении нет рекламы. Статистику использования можно включить самостоятельно, если этот пункт доступен в настройках сборки.</p>
 
       <h3>Геопозиция и маршруты</h3>
-      <p>Если вы предоставите разрешение Android, приложение использует доступную точную или примерную геопозицию, пока вы им пользуетесь. Она нужна, чтобы показать ваше местоположение, центрировать карту, начать маршрут от текущей точки и подобрать офлайн-регион. Начало маршрута можно указать на карте. Разрешение на геопозицию можно изменить в настройках Android.</p>
+      <p>Если вы предоставите разрешение Android, приложение использует доступную точную или примерную геопозицию, пока вы им пользуетесь. Она нужна, чтобы показать ваше местоположение, центрировать карту, начать маршрут от текущей точки, вести по маршруту и подобрать офлайн-регион. Начало маршрута можно указать на карте. Разрешение на геопозицию можно изменить в настройках Android.</p>
       <p>Координаты из Android, выбранные точки и расчёт маршрута обрабатываются на устройстве. Сервер расчёта маршрутов издателя не используется. Фоновая задача получает идентификатор региона и продолжает загрузку или подготовку карты без запроса геопозиции. Если вы разрешите уведомления Android, они покажут ход загрузки.</p>
 
       <h3>Запросы карт через интернет</h3>
       <p>Онлайн-карта загружает стили и тайлы из OpenFreeMap. Запросы передают служебные сетевые данные, включая IP-адрес, адрес ресурса и сведения о приложении и Android в User-Agent. Адреса тайлов показывают, какую область карты вы просматриваете, в том числе после центрирования по геопозиции. OpenFreeMap может сохранять IP и адрес запроса в журналах ошибок и временно вести журнал IP при инцидентах безопасности. Сервис может использовать Cloudflare. <a href="https://openfreemap.org/privacy/">Политика OpenFreeMap</a>.</p>
+      <p>В режимах «Спутник» и «Гибрид» приложение запрашивает спутниковые тайлы у EOX. Сетевой запрос содержит ваш IP-адрес и идентификатор тайла, по которому определяется область карты. <a href="https://eox.at/privacy-notice/">Политика EOX</a>.</p>
       <p>Для офлайн-карт приложение напрямую скачивает выгрузку OpenStreetMap у Geofabrik и проверяет обновления установленных регионов. Адрес запроса содержит название региона. В журналах Geofabrik частичный IP, URL, время и User-Agent хранятся до 90 дней. Подготовка карты и дорожного графа выполняется на устройстве. <a href="https://www.geofabrik.de/geofabrik/imprint.html">Политика Geofabrik</a>.</p>
       <p>Запросы карт передаются по HTTPS. Правила обработки и сроки хранения сетевых журналов определяют поставщики карт.</p>
+
+      <h3>Прогноз погоды</h3>
+      <p>Если вы откроете «Погоду» на построенном маршруте, приложение может отправить MET Norway округлённые координаты нескольких точек по HTTPS. Если старт взят из геопозиции, он может быть одной из таких точек. MET Norway сохраняет в сетевых журналах IP-адрес и запрошенные координаты. Приложение выбирает прогноз на нужное время на вашем устройстве и сохраняет погодные данные в локальном кэше. <a href="https://www.met.no/en/About-us/privacy">Политика MET Norway</a>.</p>
+
+      <h3>Статистика использования</h3>
+      <p>В версии 0.6.4 из Google Play сбор статистики отключён.</p>
+      <p>Если вы включите отправку статистики, приложение использует AppMetrica для анализа действий и результатов построения, загрузки, навигации и экспорта. В событиях есть название действия, профиль или способ запуска и код результата. Настройки SDK отключают получение GPS и рекламных идентификаторов. Сервис обрабатывает сетевые данные, сведения об устройстве, технический идентификатор и сведения об источнике установки. Отправку можно отключить в настройках приложения. <a href="https://appmetrica.yandex.com/docs/en/new-users/data-security">Обработка данных в AppMetrica</a>.</p>
 
       <h3>Хранение, удаление и экспорт</h3>
       <p>Скачанные карты хранятся на устройстве. Их можно удалить в настройках Мотомаршрута. Настройки приложения, кэш и временные файлы находятся в хранилище приложения. Его можно очистить в настройках Android или удалить вместе с приложением.</p>
@@ -123,17 +131,25 @@
 
     <article id="en" lang="en" aria-labelledby="en-title">
       <h2 id="en-title">Privacy policy</h2>
-      <p class="date">Moto Route for Android · <time datetime="2026-12-01">December 1, 2026</time></p>
-      <p>SamokrylTeam publishes Moto Route. The app works without an account and uses no ads or separate analytics services.</p>
+      <p class="date">Moto Route for Android · <time datetime="2026-12-02">December 2, 2026</time></p>
+      <p>SamokrylTeam publishes Moto Route. The app works without an account and uses no ads. You can opt in to usage statistics if the option is available in your build.</p>
 
       <h3>Location and routes</h3>
-      <p>If you grant Android permission, the app uses the precise or approximate location available while you use it. It uses location to show where you are, center the map, start a route from your current position, and select an offline region. You can also choose a route start on the map. You can change location permission in Android settings.</p>
+      <p>If you grant Android permission, the app uses the precise or approximate location available while you use it. It uses location to show where you are, center the map, start a route from your current position, guide you along the route, and select an offline region. You can also choose a route start on the map. You can change location permission in Android settings.</p>
       <p>Android location coordinates, selected waypoints, and route calculations are processed on your device. The publisher operates no routing server for the app. A background task receives the region identifier and can continue downloading or preparing the map without requesting your location. If you allow Android notifications, they show download progress.</p>
 
       <h3>Online map requests</h3>
       <p>The online map loads styles and tiles from OpenFreeMap. Requests carry network details such as your IP address, the requested resource URL, and app and Android information in the User-Agent. Tile URLs indicate the map area you are viewing, including when you center the map on your location. OpenFreeMap may keep IP addresses and requested URLs in error logs and temporarily log IP addresses during security incidents. It may use Cloudflare. <a href="https://openfreemap.org/privacy/">OpenFreeMap privacy policy</a>.</p>
+      <p>Satellite and Hybrid request imagery tiles from EOX. A request carries your IP address and the tile identifier, which indicates the map area. <a href="https://eox.at/privacy-notice/">EOX privacy policy</a>.</p>
       <p>For offline maps, the app downloads an OpenStreetMap extract directly from Geofabrik and checks installed regions for updates. The request URL identifies the region. Geofabrik retains logs containing a partial IP address, URL, timestamp, and User-Agent for up to 90 days. The app prepares the map and road graph on your device. <a href="https://www.geofabrik.de/geofabrik/imprint.html">Geofabrik privacy statement</a>.</p>
       <p>Map requests use HTTPS. The map providers set their own rules and retention periods for network logs.</p>
+
+      <h3>Weather forecast</h3>
+      <p>If you open Weather for a planned route, the app may send rounded coordinates of several points to MET Norway over HTTPS. If the route starts at your current location, that location may be one of the points. MET Norway logs the IP address and the requested coordinates. The app selects the forecast for the relevant time on your device and stores the weather data in its local cache. <a href="https://www.met.no/en/About-us/privacy">MET Norway privacy policy</a>.</p>
+
+      <h3>Usage statistics</h3>
+      <p>Google Play version 0.6.4 has usage statistics disabled.</p>
+      <p>If you opt in to usage statistics, the app uses AppMetrica for actions and outcomes when planning, downloading, navigating, and exporting. Events contain the action, the routing profile or trigger, and the result code. The SDK is configured to disable access to GPS and advertising identifiers. The service processes network and device information, a technical installation identifier, and installation source information. You can turn off statistics in app settings. <a href="https://appmetrica.yandex.com/docs/en/new-users/data-security">AppMetrica data processing</a>.</p>
 
       <h3>Storage, deletion, and export</h3>
       <p>Downloaded maps are stored on your device. You can delete them in Moto Route settings. App settings, cache, and temporary files are kept in app storage. You can clear it in Android settings or remove it by uninstalling the app.</p>
