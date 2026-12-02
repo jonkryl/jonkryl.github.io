@@ -38,8 +38,13 @@
 
     <h2>Игра и локальный прогресс</h2>
     <p>Для игры не нужна учётная запись. Игры сохраняют на устройстве открытые уровни и полученные
-      подсказки. В «Мотокроссе в карьере» запись лучшего заезда для призрака хранится в памяти текущего
-      сеанса приложения. Разработчик не получает имя, телефон или адрес электронной почты через игровой интерфейс.</p>
+      подсказки. Разработчик не получает имя, телефон или адрес электронной почты через игровой интерфейс.</p>
+    <p>«Мотокросс в карьере» сохраняет в собственном хранилище приложения до девяти записей для призрака,
+      по одной на каждую трассу. В записи есть время лучшего заезда и ограниченное число точек его траектории.
+      Записи призрака, время по отрезкам трассы и данные тренировочных заездов остаются на устройстве.</p>
+    <p lang="en">Quarry Motocross saves up to nine ghost replays in the app’s private storage, one per track.
+      Each replay contains the best finish time and a limited number of points along that route.
+      Ghost replays, split times, and training run data stay on the device.</p>
     <p>В «Ночном обходе» дата и отметка о прохождении обхода дня, а также настройка контраста кадра
       сохраняются на устройстве. Дата и результат обхода дня не отправляются в AppMetrica.</p>
     <p>В «Разбери завал» сохранение текущего двора и отметки о завершённых дворах хранятся на устройстве.</p>
@@ -62,6 +67,12 @@
       для каждой установки. В AppMetrica передаются количество использованных ходов и число запитанных устройств.</p>
     <p lang="en">When a player first powers a receiver on the first job in Circuit Shift, the game records one event
       per installation. It sends AppMetrica the number of moves used and the number of powered receivers.</p>
+    <p>В «Мотокроссе в карьере» при первом приземлении в обычном заезде AppMetrica получает номер трассы,
+      признак чистого приземления и категорию результата. Это чистое приземление, неверный наклон, слишком быстрое
+      снижение или оба фактора одновременно. За одну попытку такое событие передаётся только один раз.</p>
+    <p lang="en">For the first landing in a regular Quarry Motocross run, AppMetrica receives the track number,
+      whether the landing was clean, and the outcome category. The category is a clean landing, incorrect tilt,
+      a hard descent, or both factors. The game sends this event only once per attempt.</p>
     <p>SDK может обрабатывать идентификатор установки, сведения об устройстве и приложении, версию
       Android, данные сетевого соединения и собственную техническую диагностику. При соединении с
       сервисом передаётся IP-адрес, по которому может определяться страна или приблизительный регион.</p>
