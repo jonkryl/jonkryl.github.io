@@ -107,18 +107,23 @@
       <h3>Геопозиция и маршруты</h3>
       <p>Если вы предоставите разрешение Android, приложение использует доступную точную или примерную геопозицию, пока вы им пользуетесь. Она нужна, чтобы показать ваше местоположение, центрировать карту, начать маршрут от текущей точки, вести по маршруту и подобрать офлайн-регион. Начало маршрута можно указать на карте. Разрешение на геопозицию можно изменить в настройках Android.</p>
       <p>Координаты из Android, выбранные точки и расчёт маршрута обрабатываются на устройстве. Сервер расчёта маршрутов издателя не используется. Фоновая задача получает идентификатор региона и продолжает загрузку или подготовку карты без запроса геопозиции. Если вы разрешите уведомления Android, они покажут ход загрузки.</p>
+      <p>Когда вы запускаете навигацию, приложение продолжает использовать геопозицию для ведения по маршруту при выключенном экране или после переключения в другое приложение. Использование геопозиции для навигации прекращается после прибытия, остановки ведения или удаления приложения из списка недавних. Из уведомления навигации можно открыть маршрут или остановить ведение. Текст подсказок озвучивает установленный офлайн-голос Android на языке приложения.</p>
 
       <h3>Запросы карт через интернет</h3>
       <p>Онлайн-карта загружает стили и тайлы из OpenFreeMap. Запросы передают служебные сетевые данные, включая IP-адрес, адрес ресурса и сведения о приложении и Android в User-Agent. Адреса тайлов показывают, какую область карты вы просматриваете, в том числе после центрирования по геопозиции. OpenFreeMap может сохранять IP и адрес запроса в журналах ошибок и временно вести журнал IP при инцидентах безопасности. Сервис может использовать Cloudflare. <a href="https://openfreemap.org/privacy/">Политика OpenFreeMap</a>.</p>
       <p>В режимах «Спутник» и «Гибрид» приложение запрашивает спутниковые тайлы у EOX. Сетевой запрос содержит ваш IP-адрес и идентификатор тайла, по которому определяется область карты. <a href="https://eox.at/privacy-notice/">Политика EOX</a>.</p>
       <p>Для офлайн-карт приложение напрямую скачивает выгрузку OpenStreetMap у Geofabrik и проверяет обновления установленных регионов. Адрес запроса содержит название региона. В журналах Geofabrik частичный IP, URL, время и User-Agent хранятся до 90 дней. Подготовка карты и дорожного графа выполняется на устройстве. <a href="https://www.geofabrik.de/geofabrik/imprint.html">Политика Geofabrik</a>.</p>
+      <p>При подготовке дальнего маршрута приложение загружает готовые дорожные сегменты из публичного каталога BRouter. Хост получает IP-адрес, имя запрошенного файла и User-Agent. Имя файла соответствует области карты размером 5° × 5°. Расчёт выполняется на телефоне. <a href="https://brouter.de/privacypolicy.html">Политика BRouter</a>.</p>
       <p>Запросы карт передаются по HTTPS. Правила обработки и сроки хранения сетевых журналов определяют поставщики карт.</p>
 
+      <h3>Поиск мест</h3>
+      <p>Введённые координаты и поиск по скачанным картам обрабатываются на телефоне. Когда вы запускаете поиск по названию при подключении к интернету, приложение может передать текст запроса системному геокодеру Android. Его поставщик зависит от устройства и обрабатывает запрос по своим правилам.</p>
+
       <h3>Прогноз погоды</h3>
-      <p>Если вы откроете «Погоду» на построенном маршруте, приложение может отправить MET Norway округлённые координаты нескольких точек по HTTPS. Если старт взят из геопозиции, он может быть одной из таких точек. MET Norway сохраняет в сетевых журналах IP-адрес и запрошенные координаты. Приложение выбирает прогноз на нужное время на вашем устройстве и сохраняет погодные данные в локальном кэше. <a href="https://www.met.no/en/About-us/privacy">Политика MET Norway</a>.</p>
+      <p>Если вы включили прогноз, приложение автоматически загружает его после построения маршрута. При наличии сети оно может отправить MET Norway округлённые координаты нескольких точек маршрута по HTTPS. Если старт взят из геопозиции, он может быть одной из таких точек. MET Norway сохраняет в сетевых журналах IP-адрес и запрошенные координаты. Приложение выбирает прогноз на нужное время на вашем устройстве и сохраняет погодные данные в локальном кэше. <a href="https://www.met.no/en/About-us/privacy">Политика MET Norway</a>.</p>
 
       <h3>Статистика использования</h3>
-      <p>В версии 0.6.4 из Google Play сбор статистики отключён.</p>
+      <p>В версиях 0.6.4 и 0.6.5 из Google Play сбор статистики отключён.</p>
       <p>Если вы включите отправку статистики, приложение использует AppMetrica для анализа действий и результатов построения, загрузки, навигации и экспорта. В событиях есть название действия, профиль или способ запуска и код результата. Настройки SDK отключают получение GPS и рекламных идентификаторов. Сервис обрабатывает сетевые данные, сведения об устройстве, технический идентификатор и сведения об источнике установки. Отправку можно отключить в настройках приложения. <a href="https://appmetrica.yandex.com/docs/en/new-users/data-security">Обработка данных в AppMetrica</a>.</p>
 
       <h3>Хранение, удаление и экспорт</h3>
@@ -137,18 +142,23 @@
       <h3>Location and routes</h3>
       <p>If you grant Android permission, the app uses the precise or approximate location available while you use it. It uses location to show where you are, center the map, start a route from your current position, guide you along the route, and select an offline region. You can also choose a route start on the map. You can change location permission in Android settings.</p>
       <p>Android location coordinates, selected waypoints, and route calculations are processed on your device. The publisher operates no routing server for the app. A background task receives the region identifier and can continue downloading or preparing the map without requesting your location. If you allow Android notifications, they show download progress.</p>
+      <p>When you start navigation, the app continues using your location for route guidance while the screen is off or you use another app. Navigation location use ends when you arrive, stop guidance, or remove Moto Route from recent apps. You can reopen your route or stop guidance from the navigation notification. Android speaks guidance text using an installed offline voice in the app language.</p>
 
       <h3>Online map requests</h3>
       <p>The online map loads styles and tiles from OpenFreeMap. Requests carry network details such as your IP address, the requested resource URL, and app and Android information in the User-Agent. Tile URLs indicate the map area you are viewing, including when you center the map on your location. OpenFreeMap may keep IP addresses and requested URLs in error logs and temporarily log IP addresses during security incidents. It may use Cloudflare. <a href="https://openfreemap.org/privacy/">OpenFreeMap privacy policy</a>.</p>
       <p>Satellite and Hybrid request imagery tiles from EOX. A request carries your IP address and the tile identifier, which indicates the map area. <a href="https://eox.at/privacy-notice/">EOX privacy policy</a>.</p>
       <p>For offline maps, the app downloads an OpenStreetMap extract directly from Geofabrik and checks installed regions for updates. The request URL identifies the region. Geofabrik retains logs containing a partial IP address, URL, timestamp, and User-Agent for up to 90 days. The app prepares the map and road graph on your device. <a href="https://www.geofabrik.de/geofabrik/imprint.html">Geofabrik privacy statement</a>.</p>
+      <p>When preparing a long route, the app downloads ready-made road segments from the public BRouter catalog. The host receives your IP address, the requested filename, and User-Agent. The filename identifies a 5° × 5° map area. The route is calculated on your phone. <a href="https://brouter.de/privacypolicy.html">BRouter privacy policy</a>.</p>
       <p>Map requests use HTTPS. The map providers set their own rules and retention periods for network logs.</p>
 
+      <h3>Place search</h3>
+      <p>Entered coordinates and searches of downloaded maps are processed on your phone. When you submit a name search while connected to the internet, the app may send the query text to Android's system geocoder. Its provider depends on your device and handles the query under its own policies.</p>
+
       <h3>Weather forecast</h3>
-      <p>If you open Weather for a planned route, the app may send rounded coordinates of several points to MET Norway over HTTPS. If the route starts at your current location, that location may be one of the points. MET Norway logs the IP address and the requested coordinates. The app selects the forecast for the relevant time on your device and stores the weather data in its local cache. <a href="https://www.met.no/en/About-us/privacy">MET Norway privacy policy</a>.</p>
+      <p>If you enable weather forecasts, the app automatically loads them after it builds a route. When connected, it may send rounded coordinates of several points along the route to MET Norway over HTTPS. If the route starts at your current location, that location may be one of the points. MET Norway logs the IP address and the requested coordinates. The app selects the forecast for the relevant time on your device and stores the weather data in its local cache. <a href="https://www.met.no/en/About-us/privacy">MET Norway privacy policy</a>.</p>
 
       <h3>Usage statistics</h3>
-      <p>Google Play version 0.6.4 has usage statistics disabled.</p>
+      <p>Google Play versions 0.6.4 and 0.6.5 have usage statistics disabled.</p>
       <p>If you opt in to usage statistics, the app uses AppMetrica for actions and outcomes when planning, downloading, navigating, and exporting. Events contain the action, the routing profile or trigger, and the result code. The SDK is configured to disable access to GPS and advertising identifiers. The service processes network and device information, a technical installation identifier, and installation source information. You can turn off statistics in app settings. <a href="https://appmetrica.yandex.com/docs/en/new-users/data-security">AppMetrica data processing</a>.</p>
 
       <h3>Storage, deletion, and export</h3>
