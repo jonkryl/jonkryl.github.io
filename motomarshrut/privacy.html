@@ -106,7 +106,7 @@
 
       <h3>Геопозиция и маршруты</h3>
       <p>Если вы предоставите разрешение Android, приложение использует доступную точную или примерную геопозицию, пока вы им пользуетесь. Она нужна, чтобы показать ваше местоположение, центрировать карту, начать маршрут от текущей точки, вести по маршруту и подобрать офлайн-регион. Начало маршрута можно указать на карте. Разрешение на геопозицию можно изменить в настройках Android.</p>
-      <p>Координаты из Android, выбранные точки и расчёт маршрута обрабатываются на устройстве. Сервер расчёта маршрутов издателя не используется. Фоновая задача получает идентификатор региона и продолжает загрузку или подготовку карты без запроса геопозиции. Если вы разрешите уведомления Android, они покажут ход загрузки.</p>
+      <p>Координаты из Android, выбранные точки и расчёт маршрута обрабатываются на устройстве. Приложение хранит выбранные точки и профиль поездки как локальный черновик. В черновик не записывается текущая геопозиция Android. Сервер расчёта маршрутов издателя не используется. Фоновая задача получает идентификатор региона и продолжает загрузку или подготовку карты без запроса геопозиции. Если вы разрешите уведомления Android, они покажут ход загрузки.</p>
       <p>Когда вы запускаете навигацию, приложение продолжает использовать геопозицию для ведения по маршруту при выключенном экране или после переключения в другое приложение. Использование геопозиции для навигации прекращается после прибытия, остановки ведения или удаления приложения из списка недавних. Из уведомления навигации можно открыть маршрут или остановить ведение. Текст подсказок озвучивает установленный офлайн-голос Android на языке приложения.</p>
 
       <h3>Запросы карт через интернет</h3>
@@ -141,7 +141,7 @@
 
       <h3>Location and routes</h3>
       <p>If you grant Android permission, the app uses the precise or approximate location available while you use it. It uses location to show where you are, center the map, start a route from your current position, guide you along the route, and select an offline region. You can also choose a route start on the map. You can change location permission in Android settings.</p>
-      <p>Android location coordinates, selected waypoints, and route calculations are processed on your device. The publisher operates no routing server for the app. A background task receives the region identifier and can continue downloading or preparing the map without requesting your location. If you allow Android notifications, they show download progress.</p>
+      <p>Android location coordinates, selected waypoints, and route calculations are processed on your device. The app keeps your selected waypoints and riding profile as a local trip draft. It does not store your current Android location in that draft. The publisher operates no routing server for the app. A background task receives the region identifier and can continue downloading or preparing the map without requesting your location. If you allow Android notifications, they show download progress.</p>
       <p>When you start navigation, the app continues using your location for route guidance while the screen is off or you use another app. Navigation location use ends when you arrive, stop guidance, or remove Moto Route from recent apps. You can reopen your route or stop guidance from the navigation notification. Android speaks guidance text using an installed offline voice in the app language.</p>
 
       <h3>Online map requests</h3>
